@@ -1,0 +1,23 @@
+/* listings-section.css */
+.listings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 16px;
+}
+
+.listing-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 12px;
+    text-align: left;
+}
+
+
+
+.listing-card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}

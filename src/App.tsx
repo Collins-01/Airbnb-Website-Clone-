@@ -1,14 +1,18 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+
 import './App.css'
+import HomepageSearch from './layouts/homepage-search/homepage-search'
+import ListingsSection from './layouts/listings/listings-section'
+import Navbar from './layouts/nav/navbar'
+import { listings } from './models/listing-model'
 
 function App() {
-  const [count, setCount] = useState(0)
+
 
   return (
     <>
-      <nav className="navbar"> </nav>
+      <Navbar />
+      <HomepageSearch />
+      <ListingsSection listings={listings} name='Popular Homes in Texas' />
     </>
   )
 }
